@@ -2,7 +2,7 @@
 session_start();
 
 if (!isset($_SESSION['inloggad'])) {
-	header("Location: inloggning.php");
+	header("Location: ../inloggning.php");
 }
 ?>
 <!DOCTYPE html>
